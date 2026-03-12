@@ -1,0 +1,1 @@
+Removed LootTableWeaponTransformMixin because it caused loot generation to fail. Chest injection and existing loot systems remain intact. Reimplement weapon replacement on a safer hook later.

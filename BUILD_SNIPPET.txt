@@ -1,0 +1,5 @@
+REM Copy/paste build snippet (edit path + JAVA_HOME)
+cd /d "C:\Users\User\Downloads\savaru_affixes_fabric1211_BOOTSTRAP_FULL_v10_COMBAT"
+set "JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-21.0.9.1-hotspot"
+set "PATH=%JAVA_HOME%\bin;%PATH%"
+build-with-bootstrap.bat

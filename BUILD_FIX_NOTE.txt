@@ -1,0 +1,1 @@
+Fixed compile issue in ThunderfireCannonHooks: SoundEvents registry references now use .value() for World.playSound BlockPos overload on 1.21.1/Fabric.

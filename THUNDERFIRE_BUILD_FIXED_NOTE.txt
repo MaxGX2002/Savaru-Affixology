@@ -1,0 +1,2 @@
+Fixed Thunderfire Cannon sound event calls for MC 1.21.1/Fabric mappings.
+Replaced SoundEvents.*.value() with direct SoundEvents.* usage in ThunderfireCannonHooks.java.

@@ -1,0 +1,23 @@
+Savaru Affixology 0.5.0 - ranged secret verified continuation
+Date: 2026-03-10
+
+This package is a continuation/repack of the uploaded source project.
+Confirmed present in source tree:
+- SpringRainHooks.java
+- HundredBlossomsHooks.java
+- DetonationHooks.java
+- MimicArrowHooks.java
+- DistantThunderHooks.java
+- InscriptionArrowRuntime.java
+- PersistentProjectileEntityPickupMixin.java
+- PersistentProjectileEntityHitMixin.java
+- PersistentProjectileEntityTickMixin.java
+
+Confirmed system intent from source structure:
+- inscription arrow runtime tracking
+- pickup blocking hook for inscription arrows
+- TTL-based expiration support
+- owner/self-hit protection hook
+- mimic arrow random effect logic
+
+This note was added during repack so the archive clearly indicates it is the verified continuation package.
